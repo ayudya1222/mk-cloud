@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "http://172.19.139.88:3000"
+  baseURL: "https://artistic-sparkle-production.up.railway.app"
 });
 
 export default api;
